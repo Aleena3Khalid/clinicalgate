@@ -1,0 +1,6 @@
+step,stays_remaining,removed
+All ICU stays,2520,0
+"Adults (age 18 or over, age recorded)",2512,8
+First ICU stay of the hospital admission,2111,401
+APACHE IVa result and first-day variables present,1691,420
+Hospital discharge status recorded,1691,0
