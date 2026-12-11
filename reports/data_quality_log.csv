@@ -1,0 +1,27 @@
+feature,issue,values_set_to_missing
+eyes,-1 code,35
+motor,-1 code,35
+verbal,-1 code,35
+urine,-1 code,825
+wbc,-1 code,493
+temperature,-1 code,104
+respiratoryrate,-1 code,13
+sodium,-1 code,387
+heartrate,-1 code,4
+meanbp,-1 code,10
+ph,-1 code,1383
+hematocrit,-1 code,457
+creatinine,-1 code,392
+albumin,-1 code,1023
+pao2,-1 code,1383
+pco2,-1 code,1383
+bun,-1 code,397
+glucose,-1 code,253
+bilirubin,-1 code,1094
+fio2,-1 code,1383
+intubated,-1 code,0
+vent,-1 code,0
+dialysis,-1 code,0
+meds,-1 code,17
+admissionheight,outside 100 to 250,11
+admissionweight,outside 25 to 300,1
